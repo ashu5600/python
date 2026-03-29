@@ -11,6 +11,9 @@ print("Welcome to Techno Amaze Academy")
 print("We have started python series.")
 print("Please subscribe to the channel.")
 
+
+
+
 print(5*5)
 print(10/2) # float
 
